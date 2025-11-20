@@ -1,0 +1,59 @@
+# ninja log v6
+10	679	7852704756784309	zaf_final_autogen/timestamp	113cc032c4d662e8
+10	679	7852704756784309	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+10	679	7852704756784309	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+10	679	7852704756784309	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+686	2893	7852704757811830	CMakeFiles/zaf_final.dir/zaf_final_autogen/mocs_compilation.cpp.obj	15583e766546aa54
+689	2966	7852704757811830	CMakeFiles/zaf_final.dir/main.cpp.obj	36c4cc6eddfba584
+694	3014	7852704757892987	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+3014	3288	7852704781105705	zaf_final.exe	78507e522da23798
+66	306	7852717664053728	zaf_final_autogen/timestamp	113cc032c4d662e8
+66	306	7852717664053728	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+66	306	7852717664053728	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+66	306	7852717664053728	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+307	2171	7852717666455788	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2172	2343	7852717685108982	zaf_final.exe	78507e522da23798
+56	246	7852718327704243	zaf_final_autogen/timestamp	113cc032c4d662e8
+56	246	7852718327704243	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+56	246	7852718327704243	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+56	246	7852718327704243	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+247	2102	7852718329603482	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2102	2277	7852718348163738	zaf_final.exe	78507e522da23798
+67	263	7852718690996199	zaf_final_autogen/timestamp	113cc032c4d662e8
+67	263	7852718690996199	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+67	263	7852718690996199	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+67	263	7852718690996199	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+264	2133	7852718692972960	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2133	2342	7852718711650461	zaf_final.exe	78507e522da23798
+55	242	7852719416463081	zaf_final_autogen/timestamp	113cc032c4d662e8
+55	242	7852719416463081	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+55	242	7852719416463081	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+55	242	7852719416463081	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+243	2100	7852719418341742	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2100	2266	7852719436912493	zaf_final.exe	78507e522da23798
+59	251	7852722874299853	zaf_final_autogen/timestamp	113cc032c4d662e8
+59	251	7852722874299853	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+59	251	7852722874299853	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+59	251	7852722874299853	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+252	2158	7852722876238072	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2159	2322	7852722895307279	zaf_final.exe	78507e522da23798
+58	252	7852723700802035	zaf_final_autogen/timestamp	113cc032c4d662e8
+58	252	7852723700802035	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+58	252	7852723700802035	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+58	252	7852723700802035	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+253	2116	7852723702755082	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2116	2282	7852723721397139	zaf_final.exe	78507e522da23798
+55	248	7852725710944512	zaf_final_autogen/timestamp	113cc032c4d662e8
+55	248	7852725710944512	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+55	248	7852725710944512	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+55	248	7852725710944512	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+249	2118	7852725712881014	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+2118	2288	7852725731587130	zaf_final.exe	78507e522da23798
+67	1064	7852729799416670	zaf_final_autogen/timestamp	113cc032c4d662e8
+67	1064	7852729799416670	zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+67	1064	7852729799416670	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/timestamp	113cc032c4d662e8
+67	1064	7852729799416670	C:/Users/New Ameen Computer/Documents/zaf_final/build/Desktop_Qt_6_10_0_MinGW_64_bit-Debug/zaf_final_autogen/mocs_compilation.cpp	113cc032c4d662e8
+1066	4104	7852729800617521	CMakeFiles/zaf_final.dir/zaf_final_autogen/mocs_compilation.cpp.obj	15583e766546aa54
+1072	4149	7852729800679647	CMakeFiles/zaf_final.dir/main.cpp.obj	36c4cc6eddfba584
+1077	5428	7852729800740014	CMakeFiles/zaf_final.dir/mainwindow.cpp.obj	eb7fd768fcd07110
+5429	5830	7852729844264550	zaf_final.exe	78507e522da23798
